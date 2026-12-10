@@ -1,0 +1,7 @@
+series,company,measure,Q3 2023,Q3 2026,multiple (Q3 2026 / Q3 2023),units
+mu_revenue,Micron,Revenue,4010,54229,13.5,USD millions
+skhynix_revenue,SK hynix,Revenue,6909,73904,10.7,USD millions
+mu_capex,Micron,Capital expenditure (gross),1461,11110,7.6,USD millions
+skhynix_capex,SK hynix,Capital expenditure (gross),1153,8950,7.8,USD millions
+samsung_capex,Samsung (whole company),Capital expenditure (gross),9925,19016,1.9,USD millions
+mu_gross_margin,Micron,Gross margin,-10.8,86.8,n/a,percent

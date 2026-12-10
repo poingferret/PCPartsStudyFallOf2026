@@ -1,0 +1,1 @@
+bloomberg_derived_summary.csv holds the figures derived from the author's Bloomberg Terminal pull (Dec. 3, 2026). The raw Bloomberg export is withheld under UMD's Bloomberg license.
